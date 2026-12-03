@@ -81,7 +81,7 @@ stationary = (adf_pval < 0.05) and (kpss_pval > 0.05)  # both agree
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides stationarity testing utilities:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides stationarity testing utilities:
 
 ```python
 from ml4t.diagnostic.evaluation.stationarity import analyze_stationarity

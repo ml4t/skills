@@ -90,7 +90,7 @@ frac_diff = fdiff(series.to_numpy(), d=0.4)
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides batch stationarity testing:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides batch stationarity testing:
 
 ```python
 from ml4t.diagnostic.evaluation.stationarity import analyze_stationarity

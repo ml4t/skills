@@ -91,7 +91,7 @@ Start with PCA + Marchenko-Pastur filtering. Graduate to IPCA only if characteri
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides factor evaluation infrastructure for custom latent factor outputs:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides factor evaluation infrastructure for custom latent factor outputs:
 
 ```python
 from ml4t.diagnostic.api import cross_sectional_ic_series

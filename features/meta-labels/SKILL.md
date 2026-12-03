@@ -92,7 +92,7 @@ position_size = base_size * np.clip(edge, 0, 1)
 
 ## Production Implementation
 
-`ml4t-engineer` provides integrated meta-labeling with triple-barrier outcomes:
+[`ml4t-engineer`](https://github.com/ml4t/engineer) provides integrated meta-labeling with triple-barrier outcomes:
 
 ```python
 from ml4t.engineer.config import LabelingConfig

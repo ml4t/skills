@@ -92,7 +92,7 @@ Flag likely unadjusted splits: overnight return >40% with no corresponding volum
 
 ## Production Implementation
 
-`ml4t-data` validates provider output during fetches and storage-backed ingest:
+[`ml4t-data`](https://github.com/ml4t/data) validates provider output during fetches and storage-backed ingest:
 
 ```python
 from ml4t.data import DataManager

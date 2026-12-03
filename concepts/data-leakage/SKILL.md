@@ -76,7 +76,7 @@ print(pipe.score(X_test, y_test))             # honest R^2
 
 ## Production Implementation
 
-`ml4t-engineer` provides a leakage-safe dataset builder that enforces correct split ordering:
+[`ml4t-engineer`](https://github.com/ml4t/engineer) provides a leakage-safe dataset builder that enforces correct split ordering:
 
 ```python
 from ml4t.engineer import create_dataset_builder

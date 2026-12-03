@@ -96,7 +96,7 @@ if np.mean(ic[-63:]) < baseline_ic * 0.5:
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides integrated drift monitoring:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides integrated drift monitoring:
 
 ```python
 from ml4t.diagnostic.api import cross_sectional_ic_series

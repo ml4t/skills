@@ -96,7 +96,7 @@ Schema enforcement happens at load time, not downstream. This means:
 
 ## Production Implementation
 
-`ml4t-data` standardizes generic OHLCV fetches to canonical columns:
+[`ml4t-data`](https://github.com/ml4t/data) standardizes generic OHLCV fetches to canonical columns:
 
 ```python
 from ml4t.data import DataManager

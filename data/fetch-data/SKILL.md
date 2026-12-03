@@ -101,7 +101,7 @@ If your source uses `asset`, `date`, `ticker`, or `pair`, rename at load time, n
 
 ## Production Implementation
 
-`ml4t-data` provides validated fetch and batch-loading primitives:
+[`ml4t-data`](https://github.com/ml4t/data) provides validated fetch and batch-loading primitives:
 
 ```python
 from ml4t.data import DataManager

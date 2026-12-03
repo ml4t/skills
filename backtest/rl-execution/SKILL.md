@@ -84,7 +84,7 @@ class ExecutionEnv(gym.Env):
 
 ## Production Implementation
 
-`ml4t-backtest` provides execution simulation with realistic market impact:
+[`ml4t-backtest`](https://github.com/ml4t/backtest) provides execution simulation with realistic market impact:
 
 ```python
 from ml4t.backtest import BacktestConfig, CommissionType, Engine

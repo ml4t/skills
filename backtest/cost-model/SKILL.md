@@ -92,7 +92,7 @@ def estimate_capacity(gross_sharpe, turnover, cost_bps_per_turn):
 
 ## Production Implementation
 
-`ml4t-backtest` provides composable cost models:
+[`ml4t-backtest`](https://github.com/ml4t/backtest) provides composable cost models:
 
 ```python
 from ml4t.backtest import BacktestConfig, CommissionType, DataFeed, Engine

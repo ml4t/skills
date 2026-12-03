@@ -96,7 +96,7 @@ def rolling_betas(port_ret, factor_ret, window=63):
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides factor exposure and rolling attribution tools:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides factor exposure and rolling attribution tools:
 
 ```python
 from ml4t.diagnostic.evaluation.factor import FactorAnalysis, FactorData

@@ -18,7 +18,7 @@ Coding agents are strong at writing code, but financial ML has failure modes tha
 
 - **Method discipline**: every skill teaches a concept-first WRONG/CORRECT pattern.
 - **Book alignment**: skills map to the chapters and case-study workflow in *Machine Learning for Algorithmic Trading*.
-- **Production handoff**: stable patterns point to the corresponding `ml4t-data`, `ml4t-engineer`, `ml4t-backtest`, `ml4t-diagnostic`, or `ml4t-live` API.
+- **Production handoff**: stable patterns point to the corresponding [`ml4t-data`](https://github.com/ml4t/data), [`ml4t-engineer`](https://github.com/ml4t/engineer), [`ml4t-backtest`](https://github.com/ml4t/backtest), [`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) or [`ml4t-live`](https://github.com/ml4t/live) API.
 - **Agent portability**: the files are standard Markdown and can be used by Claude Code, Codex/OpenAI agents, or any tool that can discover and read local skill files.
 
 ## Installation
@@ -180,18 +180,19 @@ The first 80% teaches the method with standard Python tools such as `polars`, `n
 Some skills reference these optional production libraries:
 
 ```bash
-uv pip install ml4t-data ml4t-engineer ml4t-backtest ml4t-diagnostic ml4t-live
+uv pip install ml4t-data ml4t-engineer ml4t-backtest ml4t-diagnostic ml4t-live ml4t-models
 ```
 
-| Package | Purpose |
-|---------|---------|
-| [ml4t-data](https://pypi.org/project/ml4t-data/) | Data providers, schema enforcement, futures contracts |
-| [ml4t-engineer](https://pypi.org/project/ml4t-engineer/) | Feature computation, labeling, feature store |
-| [ml4t-backtest](https://pypi.org/project/ml4t-backtest/) | Event-driven backtesting with cost models |
-| [ml4t-diagnostic](https://pypi.org/project/ml4t-diagnostic/) | Cross-validation, IC analysis, drift detection |
-| [ml4t-live](https://pypi.org/project/ml4t-live/) | Live trading with SafeBroker risk controls |
+| Package | Purpose | Source |
+|---------|---------|--------|
+| [ml4t-data](https://pypi.org/project/ml4t-data/) | Data providers, schema enforcement, futures contracts | [ml4t/data](https://github.com/ml4t/data) |
+| [ml4t-engineer](https://pypi.org/project/ml4t-engineer/) | Feature computation, labeling, feature store | [ml4t/engineer](https://github.com/ml4t/engineer) |
+| [ml4t-backtest](https://pypi.org/project/ml4t-backtest/) | Event-driven backtesting with cost models | [ml4t/backtest](https://github.com/ml4t/backtest) |
+| [ml4t-diagnostic](https://pypi.org/project/ml4t-diagnostic/) | Cross-validation, IC analysis, drift detection | [ml4t/diagnostic](https://github.com/ml4t/diagnostic) |
+| [ml4t-live](https://pypi.org/project/ml4t-live/) | Live trading with SafeBroker risk controls | [ml4t/live](https://github.com/ml4t/live) |
+| [ml4t-models](https://pypi.org/project/ml4t-models/) | Latent factor models, IPCA, stochastic discount factors | [ml4t/models](https://github.com/ml4t/models) |
 
-The libraries are optional for reading the skills. The production snippets show how to move from the teaching pattern to validated library code.
+The libraries are optional for reading the skills. The production snippets show how to move from the teaching pattern to validated library code, and the `Source` column is where that code lives: each skill links the library it hands off to, so you can read the implementation behind a pattern before you install it.
 
 ## The Harness These Run In
 

@@ -87,7 +87,7 @@ var_param = returns.mean() + norm.ppf(0.05) * returns.std()
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides validated risk computation:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides validated risk computation:
 
 ```python
 from ml4t.diagnostic.api import PortfolioAnalysis

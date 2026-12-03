@@ -91,7 +91,7 @@ a point-in-time join. March recomputations must never leak into January training
 
 ## Production Implementation
 
-`ml4t-engineer` implements the storage layer as a DuckDB-backed offline feature
+[`ml4t-engineer`](https://github.com/ml4t/engineer) implements the storage layer as a DuckDB-backed offline feature
 store with explicit point-in-time joins:
 
 ```python
