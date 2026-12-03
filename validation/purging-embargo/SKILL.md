@@ -92,7 +92,7 @@ Rule of thumb: `embargo_size` = 10-20% of `label_horizon`.
 
 ## Production Implementation
 
-`ml4t-diagnostic` handles purging and embargo automatically in its CV splitters:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) handles purging and embargo automatically in its CV splitters:
 
 ```python
 from ml4t.diagnostic.splitters import CombinatorialCV

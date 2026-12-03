@@ -95,7 +95,7 @@ def risk_level(drawdown, realized_vol, target_vol=0.10):
 
 ## Production Implementation
 
-`ml4t-live` wraps any broker with pre-trade risk checks:
+[`ml4t-live`](https://github.com/ml4t/live) wraps any broker with pre-trade risk checks:
 
 ```python
 from ml4t.live import SafeBroker, LiveRiskConfig, AlpacaBroker

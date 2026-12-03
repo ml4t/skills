@@ -93,7 +93,7 @@ No strategy goes live without minimum 4 weeks of paper trading covering at least
 
 ## Production Implementation
 
-`ml4t-live` provides the infrastructure for safe live deployment:
+[`ml4t-live`](https://github.com/ml4t/live) provides the infrastructure for safe live deployment:
 
 ```python
 import asyncio

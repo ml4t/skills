@@ -79,7 +79,7 @@ Full Kelly maximizes long-run growth but has extreme variance. Half-Kelly sacrif
 
 ## Production Implementation
 
-`ml4t-backtest` handles position sizing inside the execution loop:
+[`ml4t-backtest`](https://github.com/ml4t/backtest) handles position sizing inside the execution loop:
 
 ```python
 from ml4t.backtest import TargetWeightExecutor, RebalanceConfig

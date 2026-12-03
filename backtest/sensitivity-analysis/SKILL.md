@@ -90,7 +90,7 @@ A healthy strategy shows a broad plateau (many green cells). A fragile strategy 
 
 ## Production Implementation
 
-Use `ml4t-backtest` for realistic execution in each grid cell:
+Use [`ml4t-backtest`](https://github.com/ml4t/backtest) for realistic execution in each grid cell:
 
 ```python
 from ml4t.backtest import Engine, DataFeed, BacktestConfig

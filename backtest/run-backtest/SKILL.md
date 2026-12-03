@@ -71,7 +71,7 @@ def event_backtest(prices: np.ndarray, signal_fn, cost_bps: float = 10):
 
 ## Production Implementation
 
-`ml4t-backtest` provides a validated event-driven engine:
+[`ml4t-backtest`](https://github.com/ml4t/backtest) provides a validated event-driven engine:
 
 ```python
 from ml4t.backtest import (

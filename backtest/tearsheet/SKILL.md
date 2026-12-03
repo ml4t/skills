@@ -85,7 +85,7 @@ Always report **gross and net** (after costs). A gross Sharpe of 1.5 that drops 
 
 ## Production Implementation
 
-`ml4t-backtest` generates tearsheets from `BacktestResult`:
+[`ml4t-backtest`](https://github.com/ml4t/backtest) generates tearsheets from `BacktestResult`:
 
 ```python
 from ml4t.backtest import Engine

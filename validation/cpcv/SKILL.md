@@ -88,7 +88,7 @@ print(f"Mean: {np.mean(scores):.3f}, Std: {np.std(scores):.3f}")
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides a validated, sklearn-compatible splitter:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides a validated, sklearn-compatible splitter:
 
 ```python
 from ml4t.diagnostic.splitters import CombinatorialCV

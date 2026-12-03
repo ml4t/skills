@@ -91,7 +91,7 @@ Four levels: **INFO** (log only), **WARNING** (Slack), **CRITICAL** (page on-cal
 
 ## Production Implementation
 
-`ml4t-live` provides monitoring hooks integrated with the trading engine:
+[`ml4t-live`](https://github.com/ml4t/live) provides monitoring hooks integrated with the trading engine:
 
 ```python
 from ml4t.live import SafeBroker, LiveRiskConfig

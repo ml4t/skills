@@ -88,7 +88,7 @@ for horizon in [1, 5, 10, 21, 63]:
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides validated IC computation with HAC corrections:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides validated IC computation with HAC corrections:
 
 ```python
 from ml4t.diagnostic.api import compute_ic_hac_stats, cross_sectional_ic_series

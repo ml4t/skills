@@ -95,7 +95,7 @@ carry = front.join(back, on=["product", "timestamp"], suffix="_back").with_colum
 
 ## Production Implementation
 
-`ml4t-data` provides futures download managers plus configurable continuous-contract builders:
+[`ml4t-data`](https://github.com/ml4t/data) provides futures download managers plus configurable continuous-contract builders:
 
 ```python
 from ml4t.data import FUTURES_REGISTRY

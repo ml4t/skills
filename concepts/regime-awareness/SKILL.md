@@ -85,7 +85,7 @@ A strategy with Sharpe 1.5 that comes entirely from one regime is fragile. Robus
 
 ## Production Implementation
 
-`ml4t-engineer` exposes regime indicators as model inputs:
+[`ml4t-engineer`](https://github.com/ml4t/engineer) exposes regime indicators as model inputs:
 
 ```python
 from ml4t.engineer import compute_features

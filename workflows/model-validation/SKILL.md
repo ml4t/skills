@@ -98,7 +98,7 @@ Gates are sequential. Do not skip to Gate 5 hoping a good holdout compensates fo
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides CPCV splitting with fold Sharpes and DSR:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides CPCV splitting with fold Sharpes and DSR:
 
 ```python
 from ml4t.diagnostic.api import ValidatedCrossValidation

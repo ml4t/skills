@@ -100,7 +100,7 @@ stable = [f for f, count in fold_selections.items() if count >= len(list(tscv.sp
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides a validated feature selection pipeline:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides a validated feature selection pipeline:
 
 ```python
 from ml4t.diagnostic.selection import FeatureSelector, SelectionReport

@@ -93,7 +93,7 @@ Artifact contracts still matter; use `ml4t-case-study-pipeline` to define them. 
 
 ## Production Implementation
 
-`ml4t-engineer` and `ml4t-backtest` cover the feature and simulation handoff:
+[`ml4t-engineer`](https://github.com/ml4t/engineer) and [`ml4t-backtest`](https://github.com/ml4t/backtest) cover the feature and simulation handoff:
 
 ```python
 from ml4t.backtest import BacktestConfig, run_backtest

@@ -82,7 +82,7 @@ df = df.sort("timestamp").with_columns(
 
 ## Production Implementation
 
-`ml4t-engineer` includes regime features in its catalog:
+[`ml4t-engineer`](https://github.com/ml4t/engineer) includes regime features in its catalog:
 
 ```python
 from ml4t.engineer import compute_features

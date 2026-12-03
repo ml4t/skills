@@ -100,7 +100,7 @@ pbo = np.mean(np.array(ranks) > 0.5)  # how often the IS winner is below median
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides validated implementations of both corrections:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides validated implementations of both corrections:
 
 ```python
 from ml4t.diagnostic.evaluation.stats import compute_pbo, benjamini_hochberg_fdr

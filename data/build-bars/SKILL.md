@@ -100,7 +100,7 @@ Calibrate the threshold as total dollar volume divided by the desired bar count.
 
 ## Production Implementation
 
-`ml4t-engineer` provides vectorized tick, volume, dollar, imbalance, and run-bar samplers:
+[`ml4t-engineer`](https://github.com/ml4t/engineer) provides vectorized tick, volume, dollar, imbalance, and run-bar samplers:
 
 ```python
 from ml4t.engineer.bars import DollarBarSampler

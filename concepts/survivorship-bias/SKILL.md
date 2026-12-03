@@ -84,7 +84,7 @@ delisting_return = {
 
 ## Production Implementation
 
-`ml4t-data` exposes a survivorship-bias-free historical US equities archive through 2018:
+[`ml4t-data`](https://github.com/ml4t/data) exposes a survivorship-bias-free historical US equities archive through 2018:
 
 ```python
 from ml4t.data.providers.wiki_prices import WikiPricesProvider

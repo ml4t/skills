@@ -80,7 +80,7 @@ The ATR multiplier controls barrier width relative to current volatility. Typica
 
 ## Production Implementation
 
-`ml4t-engineer` provides a validated, vectorized implementation:
+[`ml4t-engineer`](https://github.com/ml4t/engineer) provides a validated, vectorized implementation:
 
 ```python
 from ml4t.engineer.config import LabelingConfig

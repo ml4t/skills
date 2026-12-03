@@ -79,7 +79,7 @@ features = df.sort("symbol", "timestamp").with_columns(
 
 ## Production Implementation
 
-`ml4t-engineer` provides config-driven computation with dependency resolution for
+[`ml4t-engineer`](https://github.com/ml4t/engineer) provides config-driven computation with dependency resolution for
 single-series or per-symbol feature pipelines. For cross-sectional panels, keep
 the explicit grouped Polars logic from this skill and apply registry features
 per symbol rather than assuming automatic panel partitioning.

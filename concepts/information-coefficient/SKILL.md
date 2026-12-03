@@ -85,7 +85,7 @@ Overlapping return labels (e.g., 21-day forward returns sampled daily) reduce ef
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides IC computation with proper statistical testing:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides IC computation with proper statistical testing:
 
 ```python
 from ml4t.diagnostic.api import compute_ic_hac_stats, cross_sectional_ic_series

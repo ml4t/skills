@@ -89,7 +89,7 @@ print(f"Selected {len(selected)} / {len(feature_names)} features")
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides SHAP-based importance with cross-validated stability:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides SHAP-based importance with cross-validated stability:
 
 ```python
 from ml4t.diagnostic.api import compute_shap_importance

@@ -97,7 +97,7 @@ print(f"DSR: {dsr:.3f}")  # a probability, not a p-value: high is good
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides a direct deflated Sharpe implementation:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides a direct deflated Sharpe implementation:
 
 ```python
 from ml4t.diagnostic.evaluation.stats import deflated_sharpe_ratio

@@ -88,7 +88,7 @@ gdp_releases = pl.DataFrame({
 
 ## Production Implementation
 
-`ml4t-data` provides point-in-time access for specific datasets rather than a generic PIT join helper:
+[`ml4t-data`](https://github.com/ml4t/data) provides point-in-time access for specific datasets rather than a generic PIT join helper:
 
 ```python
 from ml4t.data.providers.fred import FREDProvider

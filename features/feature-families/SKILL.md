@@ -80,7 +80,7 @@ avg_cross_family = corr.abs().mean().mean()  # Target: < 0.3
 
 ## Production Implementation
 
-`ml4t-engineer` provides a catalog of 120+ features organized by registry
+[`ml4t-engineer`](https://github.com/ml4t/engineer) provides a catalog of 120+ features organized by registry
 category. The mapping to economic families is approximate, so carry and value
 signals often remain external features in research code.
 

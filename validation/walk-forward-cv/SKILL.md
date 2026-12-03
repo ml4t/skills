@@ -90,7 +90,7 @@ for train_idx, test_idx in tscv.split(X):
 
 ## Production Implementation
 
-`ml4t-diagnostic` provides `WalkForwardCV` with built-in purging and embargo:
+[`ml4t-diagnostic`](https://github.com/ml4t/diagnostic) provides `WalkForwardCV` with built-in purging and embargo:
 
 ```python
 from ml4t.diagnostic.splitters import WalkForwardCV
