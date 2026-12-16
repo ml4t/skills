@@ -11,6 +11,7 @@
 - The conceptual teaching pattern remains fixed: concept-first, library-recommended (80/20), with no `ml4t.*` imports before `## Production Implementation`.
 - If docs or existing skills conflict with current library source, treat library source as ground truth and update the skill/docs rather than preserving stale wrappers.
 - Repo-local authoring guidance lives in `AGENTS.md`. Runtime state, memory, transitions, and other project-management artifacts belong under `.workspace/` and are not part of the public distribution.
+- Skill evaluations (specs, rubrics, task cards, scenarios and harness scripts) live in the private `applied-artificial-intelligence/evaluation` repository under `own-agents-and-skills/skills-evals/`; `evals/` stays ignored here.
 
 ## Distribution
 
