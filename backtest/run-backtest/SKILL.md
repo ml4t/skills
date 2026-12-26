@@ -91,7 +91,12 @@ result = Engine(feed, Momentum(), config).run()
 print(f"Sharpe: {result.metrics['sharpe']:.2f}  MaxDD: {result.metrics['max_drawdown']:.1%}")
 ```
 
+For substantive analysis, pass `result` to the [tearsheet recipe](../tearsheet/SKILL.md)
+and retain the account export for later review.
+
 ## Checklist
+
+- [ ] Open the report, reconcile net return and drawdown with the account, and deliver its link
 
 - [ ] Orders fill at a future bar, not the decision bar
 - [ ] Signal function sees only past data (`prices[:t]`)

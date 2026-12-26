@@ -5,7 +5,7 @@ when_to_use: "Use when evaluating strategy quality beyond a single Sharpe number
 dependencies: [run-backtest]
 metadata:
   book_chapters: "16"
-  library: "ml4t-backtest"
+  library: "ml4t-diagnostic"
 paths: ["**/*backtest*.py", "**/*strategy*.py", "**/*engine*.py", "**/*broker*.py", "**/*cost*.py", "**/*regime*.py", "**/*tearsheet*.py"]
 ---
 # Strategy Tearsheet
@@ -85,20 +85,33 @@ Always report **gross and net** (after costs). A gross Sharpe of 1.5 that drops 
 
 ## Production Implementation
 
-[`ml4t-backtest`](https://github.com/ml4t/backtest) generates tearsheets from `BacktestResult`:
+Install `uv add 'ml4t-diagnostic[backtest,viz]'`. Use the existing result. For a
+complete saved export, load it with `BacktestResult.from_parquet(directory)`.
 
 ```python
-from ml4t.backtest import Engine
+from pathlib import Path
+import ml4t.diagnostic as diagnostic
+from ml4t.diagnostic.integration import generate_tearsheet_from_result
 
-result = Engine(feed, strategy, config).run()
-equity_df = result.to_equity_dataframe()
-daily_returns = result.to_daily_returns()
+inspect_run = getattr(diagnostic, "inspect_backtest", None)
+if inspect_run is not None:
+    report = inspect_run(result, output_dir="reports")
+else:
+    report = Path("reports/backtest.html").resolve()
+    generate_tearsheet_from_result(result, output_path=report)
+print(report.as_uri())
 ```
+
+For partial exports, pass the directory directly to `inspect_backtest` when
+available. Check the input notice. Older reports may load charts online.
 
 ## Checklist
 
+- [ ] Open the HTML, verify the active tabs and include its working link in the analysis
+- [ ] Identify missing inputs and omit unsupported comparisons
+
 - [ ] Cumulative return, drawdown, and rolling Sharpe plotted
 - [ ] Sharpe, max drawdown, Calmar, win rate, profit factor reported
-- [ ] Both gross and net metrics shown
+- [ ] Gross and net metrics reconciled where costs are available
 - [ ] Annualization matches data frequency
 - [ ] Compared to benchmark (not just absolute)
