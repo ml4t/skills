@@ -9,7 +9,7 @@ This repository turns the book's quant research discipline into runtime guidance
 Each skill is a plain `SKILL.md` file with YAML frontmatter and concise procedural guidance. Installing them means putting each individual skill directory where your agent looks for skills, which `scripts/install.sh` does from a clone or from an unpacked [release archive](https://github.com/ml4t/skills/releases).
 
 <!-- offerings:next start -->
-> **Next free session:** [ML for Trading, 3rd Edition: From Data to AI Agents](https://maven.com/p/71e502), a 30-minute live session on **Wednesday, December 23, 2026, 11:00 AM ET / 16:00 UTC**. [All courses, workshops, and free lessons](https://ml4trading.io/courses/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=offerings).
+> **Next free session:** [How to Build AI Agents with ReAct, Reflection and Planning](https://maven.com/p/c08373), a 30-minute live session on **Thursday, January 7, 2027, 11:00 AM ET / 16:00 UTC**. [All courses, workshops, and free lessons](https://ml4trading.io/courses/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=offerings).
 <!-- offerings:next end -->
 
 ## Why Use These Skills
@@ -218,7 +218,6 @@ The method in these files is also taught live, worked through on a real strategy
 
 | When | Session |
 |------|---------|
-| Wed, Dec 23, 11:00 AM ET / 16:00 UTC | [ML for Trading, 3rd Edition: From Data to AI Agents](https://maven.com/p/71e502) |
 | Thu, Jan 7, 11:00 AM ET / 16:00 UTC | [How to Build AI Agents with ReAct, Reflection and Planning](https://maven.com/p/c08373) |
 | Thu, Jan 21, 11:00 AM ET / 16:00 UTC | [Build ML for Trading Strategies with AI Agents](https://maven.com/p/f4e7f5) |
 
